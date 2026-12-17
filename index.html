@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Kennew Primary School — school information, administration, academics and admissions.">
+  <title>Kennew Primary School</title>
+  <style>
+    :root{--navy:#073477;--blue:#1456a0;--sky:#eaf4ff;--gold:#ffd52e;--ink:#17243a;--muted:#5c6b80}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.6;background:#f7faff}
+    a{color:inherit}
+    .top{background:linear-gradient(115deg,#fff,#e5f2ff);padding:26px 5%;display:flex;align-items:center;gap:18px}
+    .crest{width:70px;height:70px;border:3px solid var(--navy);border-radius:50%;display:grid;place-items:center;color:var(--navy);font-size:30px;background:white;flex:none}
+    .brand h1{margin:0;color:var(--navy);font-size:clamp(1.45rem,4vw,2.5rem);letter-spacing:.03em}
+    .brand p{margin:3px 0 0;color:#9b7200;font-weight:bold;letter-spacing:.04em}
+    nav{background:var(--navy);display:flex;flex-wrap:wrap;justify-content:center;position:sticky;top:0;z-index:5}
+    nav a{color:#fff;text-decoration:none;padding:13px 16px;font-weight:700;font-size:.94rem}
+    nav a:hover,nav a:focus{background:var(--gold);color:var(--navy)}
+    .hero{background:linear-gradient(120deg,#073477eF,#1456a0df),url('https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1600&q=80') center/cover;color:white;text-align:center;padding:72px 20px}
+    .hero h2{font-size:clamp(2rem,6vw,3.5rem);margin:0 0 10px}
+    .hero p{font-size:1.15rem;margin:0 auto 22px;max-width:680px}
+    .button{display:inline-block;background:var(--gold);color:var(--navy);font-weight:bold;text-decoration:none;padding:11px 20px;border-radius:7px}
+    main{max-width:1100px;margin:auto;padding:25px 18px 55px}
+    section{padding:38px 0;scroll-margin-top:70px}
+    section h2{color:var(--navy);font-size:1.8rem;margin:0 0 16px;border-bottom:3px solid var(--gold);display:inline-block;padding-bottom:5px}
+    .intro{max-width:800px;color:var(--muted)}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+    .card{background:white;border:1px solid #d8e5f5;border-radius:13px;padding:20px;box-shadow:0 5px 18px #12345a0d}
+    .profile{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+    .profile img{width:190px;height:220px;object-fit:cover;object-position:center 35%;border-radius:12px;border:4px solid #dcecff}
+    .role{display:inline-block;background:var(--gold);color:var(--navy);font-weight:bold;border-radius:20px;padding:5px 13px}
+    .placeholder{color:var(--muted);font-style:italic}
+    .notice{background:#fff8d9;border-left:5px solid var(--gold);padding:13px 16px;border-radius:6px;color:#574300}
+    footer{background:var(--navy);color:white;text-align:center;padding:28px 18px}
+    footer p{margin:5px}
+    @media(max-width:600px){.top{padding:18px 4%}.crest{width:54px;height:54px;font-size:23px}nav a{padding:10px 11px;font-size:.85rem}.hero{padding:55px 18px}.profile img{width:150px;height:180px}}
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="crest" aria-hidden="true">📘</div>
+    <div class="brand">
+      <h1>KENNEW PRIMARY SCHOOL</h1>
+      <p>Quality Education • Discipline • Excellence</p>
+    </div>
+  </header>
+  <nav aria-label="Main navigation">
+    <a href="#home">Home</a><a href="#about">About</a><a href="#vision">Vision &amp; Mission</a>
+    <a href="#administration">Administration</a><a href="#academics">Academics</a>
+    <a href="#teachers">Teachers</a><a href="#admissions">Admissions</a>
+    <a href="#gallery">Gallery</a><a href="#news">News</a><a href="#contact">Contact</a>
+  </nav>
+  <div class="hero" id="home">
+    <h2>Welcome to Kennew Primary School</h2>
+    <p>A place where learners are supported to grow, learn and achieve their potential.</p>
+    <a class="button" href="#about">Explore Our School</a>
+  </div>
+  <main>
+    <section id="about">
+      <h2>About Our School</h2>
+      <p class="intro">Welcome to Kennew Primary School. We are committed to providing a supportive learning environment where every child can develop knowledge, skills, good character and confidence.</p>
+      <p class="notice">School history, address, registration details and facilities can be added after the school confirms the information.</p>
+    </section>
+    <section id="vision">
+      <h2>Vision and Mission</h2>
+      <div class="grid">
+        <div class="card"><h3>Our Vision</h3><p class="placeholder">The school's approved vision statement will be added here.</p></div>
+        <div class="card"><h3>Our Mission</h3><p class="placeholder">The school's approved mission statement will be added here.</p></div>
+        <div class="card"><h3>Our Values</h3><p>Learning, respect, discipline, responsibility and excellence.</p></div>
+      </div>
+    </section>
+    <section id="administration">
+      <h2>School Administration</h2>
+      <p class="intro">The school is guided by its leadership team, working together to support teaching, learning and the wellbeing of learners.</p>
+      <div class="grid">
+        <article class="card profile">
+          <img src="assets/headteacher-wandawa-kenneth.jpg" alt="Portrait of Wandawa Kenneth">
+          <div><h3>Wandawa Kenneth</h3><span class="role">Headteacher</span><p>Provides leadership and oversees the general administration of the school.</p></div>
+        </article>
+        <article class="card">
+          <h3>Wandala Kevin</h3><span class="role">Deputy Headteacher</span>
+          <p>Supports the headteacher in the daily management of the school.</p>
+        </article>
+        <article class="card">
+          <h3>Director of Studies</h3><span class="role">Academic leadership</span>
+          <p class="placeholder">Name and photograph to be supplied by the school.</p>
+        </article>
+      </div>
+      <h3>School Management Committee</h3>
+      <p class="placeholder">Committee members and their positions will be published when the school provides the approved list.</p>
+      <h3>School Organogram</h3>
+      <p>School leadership → Headteacher → Deputy Headteacher and Director of Studies → Teaching and support staff.</p>
+    </section>
+    <section id="academics">
+      <h2>Academics</h2>
+      <p class="intro">This section will share the school's classes, curriculum, learning programmes and academic activities.</p>
+      <p class="placeholder">Please confirm the classes and programmes offered before publication.</p>
+    </section>
+    <section id="teachers">
+      <h2>Our Teachers</h2>
+      <p class="placeholder">Teacher names, subjects, class responsibilities and approved photographs will appear here after they are provided.</p>
+    </section>
+    <section id="admissions">
+      <h2>Admissions</h2>
+      <p class="intro">Families interested in enrolling a learner can contact the school for current admission requirements, fees and procedures.</p>
+      <p class="placeholder">Admission dates, requirements and fee information are awaiting confirmation.</p>
+    </section>
+    <section id="gallery">
+      <h2>School Gallery</h2>
+      <p class="placeholder">School-approved photographs of classrooms, learning activities, sports and events can be added here.</p>
+    </section>
+    <section id="news">
+      <h2>News and Events</h2>
+      <p class="placeholder">School announcements, term dates and event updates will be posted here.</p>
+    </section>
+    <section id="contact">
+      <h2>Contact Us</h2>
+      <p class="intro">For enquiries about admissions or school information, please contact the school administration.</p>
+      <p class="notice">The school's official telephone number, email address and physical location have not yet been supplied. Add verified contact details before sharing this website publicly.</p>
+    </section>
+  </main>
+  <footer>
+    <p><strong>KENNEW PRIMARY SCHOOL</strong></p>
+    <p>Quality Education • Discipline • Excellence</p>
+    <p>© <span id="year">2026</span> Kennew Primary School. All rights reserved.</p>
+  </footer>
+</body>
+</html>
